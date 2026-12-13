@@ -1,0 +1,20 @@
+{
+  "company": false,
+  "created_at": "2020-12-09T00:00:00Z",
+  "created_utc": 1607472000,
+  "excluded": 29,
+  "login": "Auto_Prima",
+  "market": "pl",
+  "not_recommended": 64,
+  "received": 5229,
+  "recommended": 5163,
+  "recommended_percent": 98.8,
+  "removed": 2,
+  "removed_after_compensation": 0,
+  "removed_by_admin": 0,
+  "removed_by_buyer": 2,
+  "seller_id": "94972268",
+  "super_seller": false,
+  "unique_not_recommended": 62,
+  "unique_recommended": 5136
+}

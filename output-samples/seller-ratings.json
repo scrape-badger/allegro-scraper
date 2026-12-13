@@ -1,0 +1,626 @@
+{
+  "market": "pl",
+  "next_page": 2,
+  "page": 1,
+  "ratings": [
+    {
+      "comment": "",
+      "created_at": "2026-12-13T16:16:21.212Z",
+      "created_utc": 1797178581.212,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1ec4d570c8863c023bbc83",
+      "language": "",
+      "offers": [
+        {
+          "id": "19088816037",
+          "title": "Olej silnikowy Liqui Moly 1 l 5W-50",
+          "url": "https://allegro.pl/oferta/olej-silnikowy-liqui-moly-1-l-5w-50-19088816037?navCategoryId=253184"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-13T16:16:21.212Z",
+      "updated_utc": 1797178581.212
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-13T15:01:36.31Z",
+      "created_utc": 1797174096.31,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1eb35070c8863c023ba2c3",
+      "language": "",
+      "offers": [
+        {
+          "id": "18871610486",
+          "title": "Filtr oleju Filtron OE 648/3",
+          "url": "https://allegro.pl/oferta/filtr-oleju-filtron-oe-648-3-18871610486?navCategoryId=49239"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-13T15:01:36.31Z",
+      "updated_utc": 1797174096.31
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-13T08:07:06.693Z",
+      "created_utc": 1797149226.693,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1e522af4807be09b43ce12",
+      "language": "",
+      "offers": [
+        {
+          "id": "19014631123",
+          "title": "Filtr Kabinowy Filtron K1248-2X",
+          "url": "https://allegro.pl/oferta/filtr-kabinowy-filtron-k1248-2x-19014631123?navCategoryId=49237"
+        },
+        {
+          "id": "19021194166",
+          "title": "Filtr paliwa Filtron PE 815/7",
+          "url": "https://allegro.pl/oferta/filtr-paliwa-filtron-pe-815-7-19021194166?navCategoryId=49240"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [
+        "Dostawa na czas"
+      ],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-13T08:07:06.693Z",
+      "updated_utc": 1797149226.693
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-12T20:18:17.571Z",
+      "created_utc": 1797106697.571,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1dac0970c8863c023aca4d",
+      "language": "",
+      "offers": [
+        {
+          "id": "19088849576",
+          "title": "1L MOTUL X-CESS 5W40 ACEA A3/B4 505.01 OLEJ SILNIKOWY",
+          "url": "https://allegro.pl/oferta/1l-motul-x-cess-5w40-acea-a3-b4-505-01-olej-silnikowy-19088849576?navCategoryId=253184"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-12T20:18:17.571Z",
+      "updated_utc": 1797106697.571
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-12T19:28:38.991Z",
+      "created_utc": 1797103718.991,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1da06770c8863c023ab833",
+      "language": "",
+      "offers": [
+        {
+          "id": "19188331214",
+          "title": "Filtr oleju Mann-Filter W 610/6",
+          "url": "https://allegro.pl/oferta/filtr-oleju-mann-filter-w-610-6-19188331214?navCategoryId=49239"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [
+        "Dostawa na czas",
+        "Dostawa przed czasem"
+      ],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-12T19:28:38.991Z",
+      "updated_utc": 1797103718.991
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-12T17:15:06.771Z",
+      "created_utc": 1797095706.771,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1d811a70c8863c023a892b",
+      "language": "",
+      "offers": [
+        {
+          "id": "18848980422",
+          "title": "Liqui Moly Засіб для зупинки витоків трансмісійної оливи 1042 50 мл",
+          "url": "https://allegro.pl/oferta/liqui-moly-uszczelniacz-dodatek-stop-wyciekom-skrzyni-biegow-1042-50ml-18848980422?navCategoryId=253220"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [
+        "Miła obsługa",
+        "Dostawa na czas"
+      ],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-12T17:15:06.771Z",
+      "updated_utc": 1797095706.771
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-12T07:44:59.615Z",
+      "created_utc": 1797061499.615,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1cfb7b70c8863c0239c2e2",
+      "language": "",
+      "offers": [
+        {
+          "id": "19181295632",
+          "title": "Klej do gwintów Mannol 9926 50 ml",
+          "url": "https://allegro.pl/oferta/klej-do-gwintow-mannol-9926-50-ml-19181295632"
+        },
+        {
+          "id": "19180918850",
+          "title": "Świeca Zapłonowa BOSCH 0 242 235 666 0242235666 FR7DC+ SUPER PLUS +8",
+          "url": "https://allegro.pl/oferta/swieca-zaplonowa-bosch-0-242-235-666-0242235666-fr7dc-super-plus-8-19180918850?navCategoryId=50759"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [
+        "Dostawa na czas"
+      ],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-12T07:44:59.615Z",
+      "updated_utc": 1797061499.615
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T21:16:46.571Z",
+      "created_utc": 1797023806.571,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1c683e9791b8864c6ecade",
+      "language": "",
+      "offers": [
+        {
+          "id": "18704786384",
+          "title": "Filtr kabinowy węglowy Filtron K1327A",
+          "url": "https://allegro.pl/oferta/filtr-kabinowy-weglowy-filtron-k1327a-18704786384?navCategoryId=49237"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [
+        "Ekologiczna przesyłka"
+      ],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T21:16:46.571Z",
+      "updated_utc": 1797023806.571
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T18:59:51.873Z",
+      "created_utc": 1797015591.873,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1c482732b72582d0d65e8b",
+      "language": "",
+      "offers": [
+        {
+          "id": "19088851690",
+          "title": "1L MOTUL 8100 X-CESS GEN2 5W-40 OLEJ SILNIKOWY",
+          "url": "https://allegro.pl/oferta/1l-motul-8100-x-cess-gen2-5w-40-olej-silnikowy-19088851690?navCategoryId=253184"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T18:59:51.873Z",
+      "updated_utc": 1797015591.873
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T18:45:39.924Z",
+      "created_utc": 1797014739.924,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1c44d39791b8864c6e92e7",
+      "language": "",
+      "offers": [
+        {
+          "id": "19188774341",
+          "title": "Wycieraczki Bosch przód 650 mm 340 mm",
+          "url": "https://allegro.pl/oferta/wycieraczki-bosch-przod-650-mm-340-mm-19188774341?navCategoryId=257361"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T18:45:39.924Z",
+      "updated_utc": 1797014739.924
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T14:15:58.127Z",
+      "created_utc": 1796998558.127,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1c059e70c8863c0238e066",
+      "language": "",
+      "offers": [
+        {
+          "id": "19188784337",
+          "title": "AR705S PIÓRO WYCIERACZKI PRZÓD TOYOTA COROLLA E21 XII",
+          "url": "https://allegro.pl/oferta/ar705s-pioro-wycieraczki-przod-toyota-corolla-e21-xii-19188784337?navCategoryId=257360"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [
+        "Dobrze zabezpieczony produkt",
+        "Dostawa przed czasem",
+        "Miła obsługa"
+      ],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T14:15:58.127Z",
+      "updated_utc": 1796998558.127
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T13:52:59.826Z",
+      "created_utc": 1796997179.826,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1c003b9791b8864c6e1cc9",
+      "language": "",
+      "offers": [
+        {
+          "id": "19077696545",
+          "title": "Mann-Filter HU 8001 x Filtr oleju",
+          "url": "https://allegro.pl/oferta/mann-filter-hu-8001-x-filtr-oleju-19077696545?navCategoryId=49239"
+        },
+        {
+          "id": "18971876053",
+          "title": "Żarówka Philips H7 55 W 1 szt.",
+          "url": "https://allegro.pl/oferta/zarowka-philips-h7-55-w-1-szt-18971876053?navCategoryId=257359"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [
+        "Dostawa na czas"
+      ],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T13:52:59.826Z",
+      "updated_utc": 1796997179.826
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T13:52:22.288Z",
+      "created_utc": 1796997142.288,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1c00169791b8864c6e1c8b",
+      "language": "",
+      "offers": [
+        {
+          "id": "19165282023",
+          "title": "TRW GDB1956 KLOCKI HAMULC. VW GOLF VII 12-",
+          "url": "https://allegro.pl/oferta/trw-gdb1956-klocki-hamulc-vw-golf-vii-12-19165282023?navCategoryId=250405"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T13:52:22.288Z",
+      "updated_utc": 1796997142.288
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T12:22:06.707Z",
+      "created_utc": 1796991726.707,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1beaee70c8863c0238b1ba",
+      "language": "",
+      "offers": [
+        {
+          "id": "19180918850",
+          "title": "Świeca Zapłonowa BOSCH 0 242 235 666 0242235666 FR7DC+ SUPER PLUS +8",
+          "url": "https://allegro.pl/oferta/swieca-zaplonowa-bosch-0-242-235-666-0242235666-fr7dc-super-plus-8-19180918850"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T12:22:06.707Z",
+      "updated_utc": 1796991726.707
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T12:12:19.265Z",
+      "created_utc": 1796991139.265,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1be8a39791b8864c6df343",
+      "language": "",
+      "offers": [
+        {
+          "id": "18977621813",
+          "title": "Filtr oleju Filtron OE 662",
+          "url": "https://allegro.pl/oferta/filtr-oleju-filtron-oe-662-18977621813?navCategoryId=49239"
+        },
+        {
+          "id": "19018474572",
+          "title": "Filtr oleju Filtron OP 616/2",
+          "url": "https://allegro.pl/oferta/filtr-oleju-filtron-op-616-2-19018474572?navCategoryId=49239"
+        },
+        {
+          "id": "19000660169",
+          "title": "Filtr powietrza Filtron AP 189/1",
+          "url": "https://allegro.pl/oferta/filtr-powietrza-filtron-ap-189-1-19000660169?navCategoryId=49241"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T12:12:19.265Z",
+      "updated_utc": 1796991139.265
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T11:03:22.616Z",
+      "created_utc": 1796987002.616,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1bd87a9791b8864c6dd715",
+      "language": "",
+      "offers": [
+        {
+          "id": "18900300744",
+          "title": "480 WYCIERACZKI TWIN 475/475MM",
+          "url": "https://allegro.pl/oferta/480-wycieraczki-twin-475-475mm-18900300744?navCategoryId=257361"
+        },
+        {
+          "id": "18900275790",
+          "title": "65C PIÓRO WYCIERACZKI BOSCH ECO 650 3397011402 /1SZT-BLISTER/",
+          "url": "https://allegro.pl/oferta/65c-pioro-wycieraczki-bosch-eco-650-3397011402-1szt-blister-18900275790?navCategoryId=257360"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [
+        "Dostawa na czas"
+      ],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T11:03:22.616Z",
+      "updated_utc": 1796987002.616
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T07:46:56.009Z",
+      "created_utc": 1796975216.009,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1baa709791b8864c6d830b",
+      "language": "",
+      "offers": [
+        {
+          "id": "18848980422",
+          "title": "Liqui Moly Uszczelniacz Dodatek Stop Wyciekom Skrzyni Biegów 1042 50ml",
+          "url": "https://allegro.pl/oferta/liqui-moly-uszczelniacz-dodatek-stop-wyciekom-skrzyni-biegow-1042-50ml-18848980422"
+        },
+        {
+          "id": "19066131334",
+          "title": "Szampon samochodowy z woskiem 2L",
+          "url": "https://allegro.pl/oferta/szampon-samochodowy-z-woskiem-2l-19066131334"
+        },
+        {
+          "id": "19021808278",
+          "title": "Zawieszka serwisowa wymiana oleju",
+          "url": "https://allegro.pl/oferta/zawieszka-serwisowa-wymiana-oleju-19021808278"
+        },
+        {
+          "id": "18971876053",
+          "title": "Żarówka Philips H7 55 W 1 szt.",
+          "url": "https://allegro.pl/oferta/zarowka-philips-h7-55-w-1-szt-18971876053"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [
+        "Dostawa na czas"
+      ],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T07:46:56.009Z",
+      "updated_utc": 1796975216.009
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T06:31:23.512Z",
+      "created_utc": 1796970683.512,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1b98bbf3d6d171c5a4a73e",
+      "language": "",
+      "offers": [
+        {
+          "id": "19133304359",
+          "title": "Filtr powietrza Filtron AR 316/1",
+          "url": "https://allegro.pl/oferta/filtr-powietrza-filtron-ar-316-1-19133304359"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [
+        "Miła obsługa",
+        "Ekologiczna przesyłka",
+        "Dobrze zabezpieczony produkt",
+        "Dostawa na czas"
+      ],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T06:31:23.512Z",
+      "updated_utc": 1796970683.512
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T06:11:24.952Z",
+      "created_utc": 1796969484.952,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1b940cf3d6d171c5a4a267",
+      "language": "",
+      "offers": [
+        {
+          "id": "19157295020",
+          "title": "Filtr paliwa BMW OE 13328591019",
+          "url": "https://allegro.pl/oferta/filtr-paliwa-bmw-oe-13328591019-19157295020?navCategoryId=49240"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [
+        "Dobrze zabezpieczony produkt",
+        "Dostawa na czas",
+        "Miła obsługa"
+      ],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T06:11:24.952Z",
+      "updated_utc": 1796969484.952
+    },
+    {
+      "comment": "",
+      "created_at": "2026-12-11T05:41:32.612Z",
+      "created_utc": 1796967692.612,
+      "edited_at": null,
+      "edited_utc": null,
+      "excluded": false,
+      "exclusion_code": "",
+      "exclusion_description": "",
+      "id": "6b1b8d0cf3d6d171c5a49d1e",
+      "language": "",
+      "offers": [
+        {
+          "id": "18891254689",
+          "title": "Liqui Moly Pro-Line Jet Clean Diesel System Reiniger 21956/5154 500ml",
+          "url": "https://allegro.pl/oferta/liqui-moly-pro-line-jet-clean-diesel-system-reiniger-21956-5154-500ml-18891254689?navCategoryId=253203"
+        }
+      ],
+      "rated_again": false,
+      "reasons": [],
+      "recommended": true,
+      "seller_reply": null,
+      "translated_comment": "",
+      "translation_language": "",
+      "updated_at": "2026-12-11T05:41:32.612Z",
+      "updated_utc": 1796967692.612
+    }
+  ],
+  "seller_id": "94972268",
+  "total_pages": 262,
+  "total_results": 5227
+}
